@@ -6,6 +6,14 @@ A collection of interconnected projects exploring how intelligent systems can be
 
 I explore security across the lifecycle of intelligent systems: from detecting malicious activity and studying adaptive evasion to evaluating defensive mechanisms and testing the security of AI agents.
 
+## Research and Development Status
+
+The AI Security Lab is an evolving collection of independent but related experiments exploring machine learning security, adversarial robustness, AI-agent security, and defensive evaluation.
+
+Each project addresses a different aspect of the security lifecycle, from generating and analyzing security telemetry to evaluating learned detectors, investigating robustness and exploring security risks in AI-enabled systems.
+
+The current repositories represent initial implementations and experimental foundations. I am actively developing the lab toward more reproducible evaluations, deeper analysis, improved testing, and integrated security experimentation. The longer-term goal is to use these projects as a foundation for continued exploration of AI security problems and the development of practical evaluation and defense techniques.
+
 ## Projects
 
 ### The Range — Experimental Security Environment
