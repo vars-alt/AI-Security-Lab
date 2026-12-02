@@ -12,7 +12,7 @@ The AI Security Lab is an evolving collection of independent but related experim
 
 Each project addresses a different aspect of the security lifecycle, from generating and analyzing security telemetry to evaluating learned detectors, investigating robustness and exploring security risks in AI-enabled systems.
 
-The current repositories represent initial implementations and experimental foundations. I am actively developing the lab toward more reproducible evaluations, deeper analysis, improved testing, and integrated security experimentation. The longer-term goal is to use these projects as a foundation for continued exploration of AI security problems and the development of practical evaluation and defense techniques.
+The current repositories represent initial implementations and experimental foundations. I am actively developing the lab toward more reproducible evaluations, deeper analysis, improved testing, and integrated security experimentation. The longer-term goal is to use these projects as a foundation for continued exploration of AI security problems and the development of practical evaluation and defense techniques.I plan to continue developing and adding results like logs and dashboards as I progress.
 
 ## Projects
 
